@@ -7,3 +7,9 @@ nav button{display:flex;flex-direction:column;align-items:center;justify-content
 #importToast[hidden]{display:none}#importToast{position:fixed;top:calc(12px + env(safe-area-inset-top, 0px));left:50%;transform:translateX(-50%);width:min(94%,620px);z-index:10;display:flex;align-items:center;gap:12px;padding:14px;background:var(--card);color:var(--ink);border:1px solid var(--green);border-radius:14px;box-shadow:0 5px 24px #0004}#importToast>span{color:var(--green);font-size:24px}#importToast div{flex:1}#importToast small{display:block;margin-top:4px}#importToast button{padding:4px 9px}#importToast.error{border-color:#d97777}#importToast.error>span{color:#d97777}
 
 .ingredient{grid-template-columns:minmax(0,1fr) 54px 54px 32px;gap:5px}.ingredient + input{margin-top:6px}.big.hint{font-size:13px;font-weight:400;color:var(--muted);line-height:1.5;margin:12px 0}
+
+/* Consistent separation between adjacent form rows. */
+.card > input:not([type="hidden"]):not([type="checkbox"]) + .grid,
+.card > select + .grid,
+.card > textarea + .grid,
+.card > .grid + .grid { margin-top:10px; }
